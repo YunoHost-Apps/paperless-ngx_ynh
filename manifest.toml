@@ -7,7 +7,7 @@ name = "Paperless-ngx"
 description.en = "Scan, index and archive all your physical documents"
 description.fr = "Scannez, triez et archivez tous vos documents papiers"
 
-version = "3.5.1~ynh1"
+version = "3.5.1~ynh2"
 
 maintainers = ["Tagada"]
 
@@ -41,7 +41,8 @@ ram.runtime = "350M"
     default = "all_users"
 
     [install.init_api_permission]
-    ask.en = "Paperless-ngx API access list"
+    ask.en = "Users with access to the Paperless-ngx API"
+    ask.fr = "Utilisateurs ayant accès à l'API Paperless-ngx"
     type = "group"
     default = "visitors"
 
@@ -49,7 +50,8 @@ ram.runtime = "350M"
     type = "user"
 
     [install.admin_pw]
-    ask.en = "Please chose a password for admin user."
+    ask.en = "Choose a password for the admin user"
+    ask.fr = "Veuillez choisir un mot de passe pour l'utilisateur admin"
     type = "password"
 
 [resources]
@@ -63,8 +65,8 @@ ram.runtime = "350M"
     autoupdate.asset = "paperless-ngx-.*.tar.xz"
 
     [resources.sources.gs]
-    url = "https://github.com/ArtifexSoftware/ghostpdl-downloads/releases/download/gs10080/ghostpdl-10.08.0.tar.xz"
-    sha256 = "94943e3c4adb7115d132b3c28b913672f2e62e6a9d802f7e754e716b1634174a"
+    url = "https://github.com/ArtifexSoftware/ghostpdl-downloads/releases/download/gs10081/ghostpdl-10.08.1.tar.xz"
+    sha256 = "907c16d16b29ffcc4932dc92ce11b4e792e1ff69ae492d7a1b4f86c46f7d6eb7"
 
     autoupdate.upstream = "https://github.com/ArtifexSoftware/ghostpdl-downloads"
     autoupdate.strategy = "latest_github_release"
