@@ -41,7 +41,8 @@ ram.runtime = "350M"
     default = "all_users"
 
     [install.init_api_permission]
-    ask.en = "Paperless-ngx API access list"
+    ask.en = "Users with access to the Paperless-ngx API"
+    ask.fr = "Utilisateurs ayant accès à l'API Paperless-ngx"
     type = "group"
     default = "visitors"
 
@@ -49,7 +50,8 @@ ram.runtime = "350M"
     type = "user"
 
     [install.admin_pw]
-    ask.en = "Please chose a password for admin user."
+    ask.en = "Choose a password for the admin user"
+    ask.fr = "Veuillez choisir un mot de passe pour l'utilisateur admin"
     type = "password"
 
 [resources]
